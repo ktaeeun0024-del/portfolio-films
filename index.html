@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>김태은 포트폴리오 영상</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@500;700&family=Anton&display=swap">
+<style>
+/* layout: one narrow column, two films stacked, each with a two-line caption; pink only on labels */
+:root{
+  --bg:#FFFFFF; --ink:#121317; --body:#3A3D45; --muted:#6B6E76; --card:#F3F4F6; --rule:#E2E4E9; --pink:#D1336B;
+  --f-body:'IBM Plex Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  --f-num:'Anton','Impact',sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#121317;--ink:#F3F4F6;--body:#C9CBD1;--muted:#8D9098;--card:#1E2026;--rule:#2C2F36;--pink:#E8578A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121317;--ink:#F3F4F6;--body:#C9CBD1;--muted:#8D9098;--card:#1E2026;--rule:#2C2F36;--pink:#E8578A;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-weight:500;line-height:1.6}
+.wrap{max-width:960px;margin:0 auto;padding-block:56px 72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:64px}
+header{display:flex;flex-direction:column;gap:12px}
+.eyebrow{font-family:var(--f-num);color:var(--pink);font-size:18px;letter-spacing:.08em}
+h1{margin:0;font-size:clamp(30px,5vw,48px);line-height:1.25;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+.lead{margin:0;font-size:clamp(17px,2.2vw,20px);color:var(--body);max-width:40em}
+section{display:flex;flex-direction:column;gap:16px}
+.label{display:flex;align-items:baseline;gap:12px;font-size:15px;color:var(--muted)}
+.label b{font-family:var(--f-num);font-weight:400;color:var(--pink);font-size:20px;letter-spacing:.04em}
+h2{margin:0;font-size:clamp(22px,3.2vw,30px);font-weight:700;letter-spacing:-.015em}
+.frame{position:relative;width:100%;max-width:100%;aspect-ratio:16/9;background:var(--card);border-radius:16px;overflow:hidden}
+.frame video{position:absolute;inset:0;width:100%;height:100%;display:block}
+.frame .wait{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:16px}
+section p{margin:0;font-size:clamp(16px,2vw,18px);color:var(--body)}
+footer{border-top:1px solid var(--rule);padding-top:24px;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:16px;color:var(--muted)}
+footer a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+footer a:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">KIM TAEEUN · PORTFOLIO FILMS</div>
+    <h1>서로 다른 경험을 엮어, 문제를 끝까지 풀어냅니다.</h1>
+    <p class="lead">포트폴리오에서 글로 설명한 내용을 영상으로 담았습니다. 각 영상은 30초가 채 되지 않습니다.</p>
+  </header>
+
+  <section aria-labelledby="f1">
+    <div class="label"><b>FILM 01</b> 반장노트 · 28초</div>
+    <h2 id="f1">말로 설명하면, 위험성평가표 초안이 나옵니다</h2>
+    <div class="frame"><div class="wait">영상을 불러오는 중입니다</div><video id="v1" controls playsinline preload="metadata" src="banjang.mp4" poster="banjang.jpg"></video></div>
+    <p>작업을 평소 말투로 설명하면 KRAS 양식의 위험성평가표 초안, 대책 전후 위험도, 작업 전 점검표, 외국인 작업자용 번역까지 이어지는 흐름입니다. 기획, 개발, 배포를 혼자 맡았고 AI 초안 242개를 한 줄씩 직접 채점했습니다.</p>
+  </section>
+
+  <section aria-labelledby="f2">
+    <div class="label"><b>FILM 02</b> 자기소개 · 28초</div>
+    <h2 id="f2">궁금하면, 일단 해 봅니다</h2>
+    <div class="frame"><div class="wait">영상을 불러오는 중입니다</div><video id="v2" controls playsinline preload="metadata" src="intro.mp4" poster="intro.jpg"></video></div>
+    <p>써브웨이 키오스크 시뮬레이션(손님 179명 직접 기록), 쇼핑몰 기록 2,069만 행 SQL 분석, 상추봇 테스트 192문항 중 189개 정답, 기업분석경진대회 50여 팀 중 최우수상. 서로 다른 네 경험을 AI 활용으로 엮어 하나의 결과로 만드는 사람, 융합형 인재 김태은입니다.</p>
+  </section>
+
+  <footer>
+    <span>김태은 · 단국대학교 경영공학과</span>
+    <a href="https://github.com/ktaeeun0024">github.com/ktaeeun0024</a>
+    <a href="https://sage-centaur-becf16.netlify.app">sage-centaur-becf16.netlify.app</a>
+  </footer>
+</div>
+
+</body>
+</html>
